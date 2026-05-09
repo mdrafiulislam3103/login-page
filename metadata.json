@@ -1,0 +1,6 @@
+{
+  "name": "Stealth Auth System",
+  "description": "A high-security full-stack authentication system with stealth branding and persistent sessions using Express, React, and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
